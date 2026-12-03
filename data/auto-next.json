@@ -1,4 +1,4 @@
-{"v":1,"source":"Rakuten Books / Google Books","updated":"2026-12-03T08:08:53.003Z","items":{
+{"v":1,"source":"Rakuten Books / Google Books","updated":"2026-12-03T19:51:56.158Z","items":{
 "31360":{"src":"r","ck":"2026-12-03","released":45,"latest":{"volume":45,"date":"2026-06-05"}},
 "38876":{"src":"r","ck":"2026-12-03","released":17,"latest":{"volume":17,"date":"2019-10-19"}},
 "41263":{"src":"r","ck":"2026-12-03","released":7,"latest":{"volume":7,"date":"2021-05-08"}},
@@ -959,7 +959,7 @@
 "165144":{"src":"r","ck":"2026-12-03","released":4,"latest":{"volume":4,"date":"2025-08-22"}},
 "165146":{"src":"r","ck":"2026-12-03","released":2,"latest":{"volume":2,"date":"2023-05-30"}},
 "165148":{"src":"r","ck":"2026-12-03","released":2,"latest":{"volume":2,"date":"2023-11-25"}},
-"165150":{"src":"r","ck":"2026-12-02","released":9,"latest":{"volume":9,"date":"2026-07-16"}},
+"165150":{"src":"r","ck":"2026-12-04","released":9,"latest":{"volume":9,"date":"2026-07-16"}},
 "165200":{"src":"r","ck":"2026-12-03","released":1,"latest":{"volume":1,"date":"2020-09-15"}},
 "165238":{"src":"r","ck":"2026-12-03","released":2,"latest":{"volume":2,"date":"2024-04-02"}},
 "165246":{"src":"r","ck":"2026-12-03","released":2,"latest":{"volume":2,"date":"2023-12-28"}},
@@ -1569,5 +1569,14 @@
 "220262":{"src":"r","ck":"2026-12-03","released":3,"latest":{"volume":3,"date":"2024-07-10"}},
 "220337":{"src":"r","ck":"2026-12-03","released":2,"latest":{"volume":2,"date":"2025-07-07"}},
 "220341":{"src":"r","ck":"2026-12-03","released":2,"latest":{"volume":2,"date":"2025-01-07"}},
-"220540":{"src":"r","ck":"2026-12-03","released":5,"latest":{"volume":5,"date":"2026-09-01"}}
+"220540":{"src":"r","ck":"2026-12-03","released":5,"latest":{"volume":5,"date":"2026-09-01"}},
+"220576":{"src":"r","ck":"2026-12-04","released":2,"next":{"volume":3,"date":"2026-12-10","url":"https://books.rakuten.co.jp/rb/18852328/"},"latest":{"volume":2,"date":"2026-11-10"}},
+"220586":{"src":"r","ck":"2026-12-04","released":2,"latest":{"volume":2,"date":"2026-06-02"}},
+"220587":{"src":"r","ck":"2026-12-04","released":2,"latest":{"volume":2,"date":"2026-11-30"}},
+"220588":{"src":"r","ck":"2026-12-04","released":1,"latest":{"volume":1,"date":"2026-07-16"}},
+"220589":{"src":"r","ck":"2026-12-04","released":2,"latest":{"volume":2,"date":"2026-07-21"}},
+"220590":{"src":"r","ck":"2026-12-04","released":2,"latest":{"volume":2,"date":"2026-08-08"}},
+"220591":{"src":"r","ck":"2026-12-04","released":2,"latest":{"volume":2,"date":"2026-11-19"}},
+"220592":{"src":"r","ck":"2026-12-04","released":2,"next":{"volume":3,"date":"2026-12-21","url":"https://books.rakuten.co.jp/rb/18869145/"},"latest":{"volume":2,"date":"2026-05-20"}},
+"220595":{"src":"r","ck":"2026-12-04","released":1,"latest":{"volume":1,"date":"2026-07-16"}}
 }}
