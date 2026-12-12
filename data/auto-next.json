@@ -1,4 +1,4 @@
-{"v":1,"source":"Rakuten Books / Google Books","updated":"2026-12-12T10:32:56.271Z","items":{
+{"v":1,"source":"Rakuten Books / Google Books","updated":"2026-12-12T14:57:19.695Z","items":{
 "31360":{"src":"r","ck":"2026-12-12","released":45,"latest":{"volume":45,"date":"2026-06-05"}},
 "38876":{"src":"r","ck":"2026-12-12","released":17,"latest":{"volume":17,"date":"2019-10-19"}},
 "41263":{"src":"r","ck":"2026-12-12","released":7,"latest":{"volume":7,"date":"2021-05-08"}},
@@ -1567,6 +1567,6 @@
 "220592":{"src":"r","ck":"2026-12-04","released":2,"next":{"volume":3,"date":"2026-12-21","url":"https://books.rakuten.co.jp/rb/18869145/"},"latest":{"volume":2,"date":"2026-05-20"}},
 "220595":{"src":"r","ck":"2026-12-12","released":1,"latest":{"volume":1,"date":"2026-07-16"}},
 "220759":{"src":"r","ck":"2026-12-12","released":4,"latest":{"volume":4,"date":"2025-10-15"}},
-"220854":{"src":"r","ck":"2026-12-11"},
+"220854":{"src":"r","ck":"2026-12-12"},
 "220938":{"src":"r","ck":"2026-12-12","released":4,"latest":{"volume":4,"date":"2026-08-03"}}
 }}
