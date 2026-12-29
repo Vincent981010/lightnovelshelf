@@ -1,4 +1,4 @@
-{"v":1,"source":"Rakuten Books / Google Books","updated":"2026-12-29T02:44:28.119Z","items":{
+{"v":1,"source":"Rakuten Books / Google Books","updated":"2026-12-29T07:20:37.754Z","items":{
 "31360":{"src":"r","ck":"2026-12-29","released":45,"latest":{"volume":45,"date":"2026-06-05"}},
 "31401":{"src":"r","ck":"2026-12-22","released":3,"latest":{"volume":3,"date":"2009-07-31"}},
 "31423":{"src":"r","ck":"2026-12-22","released":5,"latest":{"volume":5,"date":"2019-04-26"}},
@@ -2270,6 +2270,7 @@
 "217450":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2024-12-27"}},
 "217504":{"src":"r","ck":"2026-12-29","released":4,"latest":{"volume":4,"date":"2026-03-18"}},
 "217512":{"src":"r","ck":"2026-12-29","released":4,"latest":{"volume":4,"date":"2026-11-20"}},
+"217525":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2022-06-17"}},
 "217570":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2025-11-29"}},
 "217646":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2026-10-01"}},
 "217691":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2025-12-19"}},
@@ -2361,5 +2362,8 @@
 "221725":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2023-08-18"}},
 "221734":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2025-05-02"}},
 "221735":{"src":"r","ck":"2026-12-29"},
-"221738":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2024-10-19"}}
+"221738":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2024-10-19"}},
+"221763":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2025-05-19"}},
+"221765":{"src":"r","ck":"2026-12-29","released":4,"latest":{"volume":4,"date":"2025-02-19"}},
+"221766":{"src":"r","ck":"2026-12-29","released":2,"latest":{"volume":2,"date":"2024-09-19"}}
 }}
